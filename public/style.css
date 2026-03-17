@@ -1,0 +1,170 @@
+:root {
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --text: #122137;
+  --muted: #5d718c;
+  --line: #d8e1ec;
+  --brand: #0d63ff;
+  --brand-dark: #0a49be;
+  --error: #bd2f2f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: radial-gradient(circle at top left, #e7f1ff 0%, #f6f8fb 40%, #ecf2fb 100%);
+}
+
+.container {
+  width: min(980px, 94vw);
+  margin: 26px auto 34px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 8px 0 0;
+}
+
+.card {
+  margin-top: 20px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 16px 30px rgba(14, 33, 57, 0.08);
+}
+
+.card h2 {
+  margin: 0 0 12px;
+}
+
+.tip {
+  margin: 10px 0 8px;
+  color: var(--muted);
+}
+
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.stage {
+  margin-top: 10px;
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  min-height: 180px;
+  background: #fff;
+}
+
+.stage.dark {
+  background: #0f1725;
+}
+
+.stage img,
+.stage video {
+  width: 100%;
+  display: block;
+}
+
+#imagePreview,
+#videoPreview {
+  max-height: 70vh;
+}
+
+#imageOverlay,
+#videoOverlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button,
+select {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  background: var(--brand);
+  border-color: var(--brand-dark);
+  color: #fff;
+}
+
+button:hover {
+  background: var(--brand-dark);
+}
+
+.status {
+  min-height: 20px;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #1a4f96;
+}
+
+.status.error {
+  color: var(--error);
+}
+
+.result {
+  margin-top: 12px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.result img,
+.result video {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.result a {
+  margin-top: 10px;
+  display: inline-block;
+  color: var(--brand-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: min(980px, 96vw);
+    margin-top: 16px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}

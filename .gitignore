@@ -1,0 +1,16 @@
+node_modules/
+storage/uploads/*
+storage/outputs/*
+!storage/uploads/.gitkeep
+!storage/outputs/.gitkeep
+*.log
+*.pid
+sample*
+tunnel_test.png
+
+.vercel
+app/
+fixed_*
+bad_edge.png
+big_dummy*
+vercel_test.*

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watermark Remover + Image Enhancer</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Image/Video Watermark Remover + HD Enhancer</h1>
+    <p id="globalTip" class="subtitle">Upload, select area, submit task, then wait for background processing.</p>
+
+    <section class="card">
+      <h2>Image Watermark Removal</h2>
+      <input id="imageInput" type="file" accept="image/*">
+      <p class="tip">Drag to draw the watermark rectangle. The backend runs as an async job.</p>
+      <div class="stage">
+        <img id="imagePreview" alt="image preview">
+        <canvas id="imageOverlay"></canvas>
+      </div>
+      <div class="actions">
+        <button id="clearImageRectBtn" type="button">Clear Selection</button>
+        <button id="runImageRemoveBtn" type="button">Start Job</button>
+      </div>
+      <p id="imageStatus" class="status"></p>
+      <div id="imageResultWrap" class="result hidden">
+        <img id="imageResultPreview" alt="image result">
+        <a id="imageResultDownload" href="#" download="watermark_removed.png">Download Image</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Video Watermark Removal</h2>
+      <input id="videoInput" type="file" accept="video/*">
+      <p class="tip">Drag to draw watermark area. Long videos are processed in background queue.</p>
+      <div class="stage dark">
+        <video id="videoPreview" controls></video>
+        <canvas id="videoOverlay"></canvas>
+      </div>
+      <div class="actions">
+        <button id="clearVideoRectBtn" type="button">Clear Selection</button>
+        <button id="runVideoRemoveBtn" type="button">Start Job</button>
+      </div>
+      <p id="videoStatus" class="status"></p>
+      <div id="videoResultWrap" class="result hidden">
+        <video id="videoResultPreview" controls></video>
+        <a id="videoResultDownload" href="#" download="watermark_removed.mp4">Download Video</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Blurry Image To HD</h2>
+      <input id="enhanceInput" type="file" accept="image/*">
+      <div class="actions">
+        <label for="scaleFactor">Scale</label>
+        <select id="scaleFactor">
+          <option value="2">2x</option>
+          <option value="3">3x</option>
+        </select>
+        <button id="runEnhanceBtn" type="button">Start Job</button>
+      </div>
+      <p id="enhanceStatus" class="status"></p>
+      <div id="enhanceResultWrap" class="result hidden">
+        <img id="enhanceResultPreview" alt="enhance result">
+        <a id="enhanceResultDownload" href="#" download="enhanced_hd.png">Download Image</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

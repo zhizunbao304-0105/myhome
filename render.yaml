@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: watermark-hd-tool
+    runtime: node
+    autoDeploy: true
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: MAX_UPLOAD_MB
+        value: 200
+      - key: JOB_RETENTION_HOURS
+        value: 24

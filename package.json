@@ -1,0 +1,17 @@
+{
+  "name": "watermark-hd-web",
+  "version": "1.0.0",
+  "description": "Image/video watermark remover and blurry image enhancer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ffprobe-static": "^3.1.0",
+    "ffmpeg-static": "^5.2.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "multer": "^1.4.5-lts.2",
+    "uuid": "^11.1.0"
+  }
+}
